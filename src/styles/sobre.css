@@ -1,73 +1,47 @@
-/* Fundo geral */
-body {
-  margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  background-color: #0f0f0f;
-  color: #ffffff;
+/* Container principal da página "Sobre" */
+.sobre-container {
+  max-width: 900px; /* limita a largura máxima do conteúdo */
+  margin: auto; /* centraliza o container na tela */
+  padding: 30px 20px; /* espaço interno (cima/baixo e lados) */
 }
 
-/* Container principal */
-.curiosidades {
-  max-width: 900px;
-  margin: auto;
-  padding: 30px 20px;
+/* Estilo do título principal */
+.sobre-container h1 {
+  text-align: center; /* centraliza o texto */
+  margin-bottom: 40px; /* espaço abaixo do título */
 }
 
-/* Título principal */
-.curiosidades h1 {
-  text-align: center;
-  font-size: 2.5rem;
-  margin-bottom: 40px;
-  color: #e50914; 
+/* Card de cada personagem */
+.personagem-card {
+  display: flex; /* ativa o flexbox (coloca itens lado a lado) */
+  align-items: center; /* alinha verticalmente imagem e texto */
+  gap: 20px; /* espaço entre imagem e texto */
+
+  background: #1a1a1a; /* fundo escuro */
+  border-radius: 15px; /* bordas arredondadas */
+  padding: 20px; /* espaço interno */
+  margin-bottom: 25px; /* espaço entre os cards */
 }
 
-/* Seções */
-.curiosidades section {
-  background: #1a1a1a;
-  border-radius: 15px;
-  padding: 20px;
-  margin-bottom: 25px;
-  box-shadow: 0 0 15px rgba(0,0,0,0.5);
-  transition: transform 0.3s ease;
+/* Imagem do personagem */
+.personagem-card img {
+  width: 250px; /* largura fixa da imagem */
+  border-radius: 10px; /* deixa a imagem com cantos arredondados */
+  flex-shrink: 0; /* impede que a imagem diminua de tamanho */
 }
 
-/* Efeito ao passar o mouse */
-.curiosidades section:hover {
-  transform: scale(1.02);
+/* Container do texto */
+.personagem-texto {
+  flex: 1; /* faz o texto ocupar o espaço restante */
 }
 
-/* Títulos das seções */
-.curiosidades h2 {
-  margin-bottom: 10px;
-  color: #f5c518; 
+/* Título do personagem */
+.personagem-texto h2 {
+  margin-bottom: 10px; /* espaço abaixo do título */
 }
 
-/* Texto */
-.curiosidades p {
-  line-height: 1.6;
-  color: #ccc;
-}
-
-/* Lista */
-.curiosidades ul {
-  padding-left: 20px;
-}
-
-.curiosidades li {
-  margin-bottom: 8px;
-}
-
-/* Imagens */
-.curiosidades img {
-  width: 100%;
-  max-width: 300px;
-  display: block;
-  margin: 15px auto 0;
-  border-radius: 10px;
-  transition: transform 0.3s ease;
-}
-
-/* Zoom na imagem */
-.curiosidades img:hover {
-  transform: scale(1.05);
+/* Parágrafo do personagem */
+.personagem-texto p {
+  color: #ccc; /* cor do texto (cinza claro) */
+  line-height: 1.6; /* espaçamento entre linhas */
 }

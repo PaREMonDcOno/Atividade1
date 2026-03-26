@@ -2,12 +2,13 @@ import assets from '../assets/chefe.jpg';
 import '../styles/home.css';
 function Home() {
   return (
-    <div className="curiosidades">
+    <div className="home-container">
       <h1>O Poderoso Chefão</h1>
 
-      <section>
+      <section className='home-card'>
         <img src={assets} alt="Imagem do Poderoso Chefão" />
 
+      <div className='home-texto'>
         <p>
         “O Poderoso Chefão” conta a história da poderosa família mafiosa Corleone,
         liderada por Don Vito Corleone, um chefe respeitado no mundo do crime em Nova York.
@@ -25,6 +26,7 @@ function Home() {
         da máfia para alguém cada vez mais envolvido e estratégico, assumindo um papel
         central dentro da família.
         </p>
+        </div>
       </section>
     </div>
   );
